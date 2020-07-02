@@ -139,4 +139,4 @@ The Seriesinfo.csv includes major scanning parameters for each sequence. Note th
 ### References
 
 [FUGUE]: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE "FUGUE"
-[TOPUP}: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup "TOPUP"
+[TOPUP]: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/topup "TOPUP"
