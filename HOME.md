@@ -140,7 +140,7 @@ The Seriesinfo.csv includes major scanning parameters for each sequence. Note th
 | 27 | 152303.729000 | BOLD_REST2_PA | BOLD_REST2_PA | EP | epfid2d1_86 | 800.0 | 34.4 |  | 52.0 | 688 688 | 2.3953487873077 2.3953487873077 | 2.4000000953674 | 1.0 | ORIGINAL PRIMARY M MB ND NORM MOSAIC | 0.0000028 | 0.0006299998362000425 | RL | PA | AXI | HFS | /mnt/pub/MRI/Human/ATR-BMB_Q3/BMB_ATR_TS/ATR_Prismaf_HARP_9503_001_MR1/SCANS/27/DICOM/1.3.12.2.1107.5.2.43.67085.30000019062804330654600000001-27-1-cbkn1p.dcm | 1.3.12.2.1107.5.2.43.67085.2019062815221345489362937.0.0.0 | 1.3.12.2.1107.5.2.43.67085.30000019062804330654600000001 |
 
 
-| Key | Val |
+| title | value |
 |-|-|
 | Patient Name | MR20190628133306 |
 | Patient ID | MR20190628133306 |
@@ -157,7 +157,7 @@ The Seriesinfo.csv includes major scanning parameters for each sequence. Note th
 | Manufacturer | SIEMENS |
 | Model | Prisma_fit |
 | Institution | ATR |
-| System |  |
+| System | N4_VE11C_LATEST_20160120 |
 | Gradient | AS82 |
 | PatAUSJID |  |
 | StudyUID | 1.3.12.2.1107.5.2.43.67085.30000019062804330654600000001 |
