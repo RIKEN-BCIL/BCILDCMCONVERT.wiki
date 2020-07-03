@@ -3,7 +3,7 @@
 ### Example Studyinfo.csv
 This file records various information on the study, patient, and MR scanner. It also includes a type of gradient coil, which is needed when applying non-linear gradient distortion unwarping ([gradunwarp][]). 
 
-Note that if you apply gradunwarp, you may need to get the correction coefficients from Siemens, since these coefficients are considered to be proprietary information. To access these coefficients, your institution must have a research agreement or be willing to sign a non-disclosure agreement with the vendor. Please contact with a local Siemens collaboration manager regarding non-disclosure agreement. If you belong to Japanese institution, please contact to [Katsutoshi Murata (Siemens Healthcare K.K.)](mailto:katsutoshi.murata@siemens-healthineers.com).
+Note that if you apply gradunwarp, you may need to get the correction coefficients from Siemens, since these coefficients are considered to be proprietary information. To access these coefficients, your institution must have a research agreement or be willing to sign a non-disclosure agreement with the vendor. If you don't have non-disclosure agreement, please contact to a local Siemens collaboration manager. If you belong to Japanese institution, please contact to [Katsutoshi Murata (Siemens Healthcare K.K.)](mailto:katsutoshi.murata@siemens-healthineers.com).
 
 [gradunwarp]: https://github.com/Washington-University/gradunwarp/releases "gradunwarp"
 
