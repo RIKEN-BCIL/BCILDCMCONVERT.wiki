@@ -17,7 +17,7 @@ Note that if you apply gradunwarp, you may need to get the correction coefficien
 | Patient's Size | 1.65 |
 | Patient's Weight | 50.0 |
 | Patient's Position | HFS |
-| Study Date | 20190628 |
+| Study Date | 2019XXXX |
 | Study Description | BMB_ATR |
 | Requesting physician |  |
 | Station | MRC35283 |
