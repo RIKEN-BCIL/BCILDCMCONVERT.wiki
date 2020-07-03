@@ -27,7 +27,7 @@ This file records various information on the study, patient, and MR scanner. It 
 | PatAUSJID |  |
 | StudyUID | 1.3.12.2.1107.5.2.43.67085.30000019062804330654600000001 |
 
-Note that if you apply gradunwarp, you may need to get the correction coefficients from Siemens, since these coefficients are considered to be proprietary information. To access these coefficients, your institution must have a research agreement or be willing to sign a non-disclosure agreement with the vendor. If you don't have non-disclosure agreement, please contact to a local Siemens collaboration manager. If you belong to Japanese institution, please contact to [Katsutoshi Murata (Siemens Healthcare K.K.)](mailto:katsutoshi.murata@siemens-healthineers.com).
+Note that if you apply gradunwarp, you may need to get the correction coefficients specific to the type of gradient coil (e.g. AS82) from Siemens, since these coefficients are considered to be proprietary information. To access these coefficients, your institution must have a research agreement or be willing to sign a non-disclosure agreement with the vendor. If you don't have non-disclosure agreement, please contact to a local Siemens collaboration manager. If you belong to Japanese institution, please contact to [Katsutoshi Murata (Siemens Healthcare K.K.)](mailto:katsutoshi.murata@siemens-healthineers.com).
 
 ### Example Seriesinfo.csv
 The Seriesinfo.csv includes major scanning parameters for each sequence. Note that it records dwell time in read and phase and their directions, which are needed to correct distortion of images using a gradient-echo fieldmap ([FUGUE][]) or spin-echo fieldmap method ([TOPUP][]).  
