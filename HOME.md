@@ -5,6 +5,7 @@ This file records various information on the study, patient, and MR scanner. It 
 
 [gradunwarp]: https://github.com/Washington-University/gradunwarp/releases "gradunwarp"
 
+<sub>
 | title | value |
 |-|-|
 | Patient Name | MR2019XXXXXXXXXX |
@@ -26,7 +27,7 @@ This file records various information on the study, patient, and MR scanner. It 
 | Gradient | AS82 |
 | PatAUSJID |  |
 | StudyUID | 1.3.12.2.1107.5.2.43.67085.30000019062804330654600000001 |
-
+</sub>
 Note that if you apply gradunwarp, you may need to get the correction coefficients specific to the type of **gradient coil** (e.g. AS82) from Siemens, since these coefficients are considered to be proprietary information. To access these coefficients, your institution must have a research agreement or be willing to sign a non-disclosure agreement with the vendor. If you don't have such an agreement, please contact to a local Siemens collaboration manager. If you belong to the university/institute in Japan, please contact to [Katsutoshi Murata (Siemens Healthcare K.K.)](mailto:katsutoshi.murata@siemens-healthineers.com).
 
 ### Example Seriesinfo.csv
